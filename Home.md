@@ -39,7 +39,7 @@ In `void execute_cmd(char* cmd, Page* page);` you can add an action.
 
 In `bool test_cond(char* cond, Player player);` you can add a condition.
 
-### How to create a page
+## 3.How to create a page
 All pages is write in a [toml](https://toml.io/en/) file.
 
 Please go to [the toml website](https://toml.io/en/) before create your first page.
@@ -63,7 +63,7 @@ Each button is defined an array with 3 values:
 
 To find all actions and conditions possible, go to the main [README](https://github.com/eVisualUser/Return-To-Zero/blob/main/README.md).
 
-### How to create your custom game.
+## 4.How to create your custom game.
 Let's doing it step by step:
 1. Create a project directory.
 2. Place a copy of the executable in (if you wont compile, download a game release and thief the executable).
