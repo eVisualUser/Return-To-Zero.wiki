@@ -70,7 +70,7 @@ Let's doing it step by step:
 3. Get the `input` file from the sources and edit it as your wish.
 4. Create a folder named `pages`
 4. In this folder create a file names `index.csv`
-5. Create a page named `failed.toml`, this page will be loaded if you a page doesn't exist.
+5. Create a page named `failed.toml`, this page will be loaded if a page doesn't exist.
 6. Create your first page, that can be your main menu.
 7. Write the path of your first page into the csv file with this id next (example : `./menu.toml;000;`).
 8. Execute the executable and try your game.
