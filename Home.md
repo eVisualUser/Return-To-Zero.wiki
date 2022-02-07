@@ -61,7 +61,7 @@ Each button is defined an array with 3 values:
 2. Actions
 3. Condition
 
-To find all actions and conditions possible, go to the main [README](https://github.com/eVisualUser/Return-To-Zero/wiki/Pages).
+To find all actions and conditions possible, go to the main [specific page](https://github.com/eVisualUser/Return-To-Zero/wiki/Pages).
 
 ## 4.How to create your custom game.
 Let's doing it step by step:
