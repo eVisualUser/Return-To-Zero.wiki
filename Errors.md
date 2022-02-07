@@ -12,6 +12,7 @@ In this page is describe all error you can meet.
 
 >### Cannot Parse
 >> This error would say, than the toml syntax is not respected.
+>> You can use editor like sublime text with TOML package to highlight errors.
 
 >### Cannot Open
 >> Commonly append when the path of a page is break.
