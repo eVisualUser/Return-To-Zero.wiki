@@ -46,40 +46,73 @@ This page contain all information about the actions, conditions and writing page
 >> ```
 >> Mag 1 in sociability.
 
-> ## +weight
+> ### +weight
 >>```
 >>+weight;
 >>```
 >>Add 1 of weight.
 
-> ## -Weight
+> ### -Weight
 >> ```
 >> -weight
 >> ```
 >> Mag 1 of weight.
 
-> ## +speed
+> ### +speed
 >>```
 >>+speed;
 >>```
 >> Add 1 of speed
 
-> ## -speed
+> ### -speed
 >>```
 >>-speed;
 >>```
 >> Mag 1 of speed.
 
-> ## +inv
+> ### +inv
 >>```
 >>+inv;
 >>```
 >> Add 1 slot in the inventory.
 
-> ## -inv
+> ### -inv
 >>```
 >>-inv
 >>```
 >> Mag 1 slot in the inventory.
+
+> ### Set as Doctor
+>>```
+>>doc;
+>>```
+>> Set the player specialty as Doctor.
+
+> ### Set as Engineer
+>>```
+>>eng;
+>>```
+>> Set the player specialty as Engineer.
+
+> ### Set as Geologist
+>>```
+>>geo;
+>>```
+>> Set the player specialty as Geologist.
+
+> ### Set Player Alive
+>>```
+>>alive;
+>>```
+>> Set the player as alive.
+
+> ### Set Player Dead
+>>```
+>>dead;
+>>```
+>> Set the player as dead.
+
+***
+
 ## Conditions
 
