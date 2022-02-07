@@ -112,7 +112,117 @@ This page contain all information about the actions, conditions and writing page
 >>```
 >> Set the player as dead.
 
+> ### +syringe
+>>```
+>>+syringe;
+>>```
+>> Add one syringe
+
+> ### -syringe
+>>```
+>>-syringe;
+>>```
+>> Mag one syringe
+
+> ### +gapple hook
+>>```
+>>+grapple_hook;
+>>```
+>> Add 1 Grapple Hook
+
+> ### -gapple hook
+>>```
+>>-grapple_hook;
+>>```
+>> Mag 1 Grapple Hook
+
+> ### +pickaxe
+>>```
+>>+pickaxe;
+>>```
+>> Add 1 Piackaxe.
+
+> ### +cabon boots
+>>```
+>>+carbon_boots;
+>>```
+>> Add 1 Carbon Booots
+
+> ### -cabon boots
+>>```
+>>-carbon_boots;
+>>```
+>> Mag 1 Carbon Booots
+
+> ### +flare
+>>```
+>>+flare
+>>```
+>> Add 1 flare.
+
+> ### -flare
+>>```
+>>-flare
+>>```
+>> Mag 1 flare.
+
 ***
 
 ## Conditions
+
+> ### Luck Upper
+>>```
+>>luck>3;
+>>```
+>> True if luck is upper than the specified value.
+
+> ### Luck Lower
+>>```
+>>luck<3;
+>>```
+>> True if luck is lower than the specified value.
+
+> ### Life Upper
+>>```
+>>life>3;
+>>```
+>> True if life is upper than the specified value.
+
+> ### Life Lower
+>>```
+>>life<3;
+>>```
+>> True if life is lower than the specified value.
+
+> ### Weigh Upper
+>>```
+>>weigh>3;
+>>```
+>> True if the weigh is upper than the specified value.
+
+> ### Weigh Lower
+>>```
+>>weigh<3;
+>>```
+>> True if the weigh is lower than the specified value.
+
+> ### Speed Upper
+>>```
+>>speed>3;
+>>```
+>> True if the speed is upper than the specified value.
+
+> ### Speed Lower
+>>```
+>>speed<3;
+>>```
+>> True if the speed is lower than the specified value.
+
+> ### Inventory Is Full
+>>```
+>>invfl;
+>>```
+>> True if the inventory is full.
+
+
 
