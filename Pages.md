@@ -172,47 +172,6 @@ This page contain all information about the actions, conditions and writing page
 >>```
 >> True if luck is lower than the specified value.
 
-> ### Life Upper
->>```
->>life>3;
->>```
->> True if life is upper than the specified value.
-
-> ### Life Lower
->>```
->>life<3;
->>```
->> True if life is lower than the specified value.
-
-> ### Weigh Upper
->>```
->>weigh>3;
->>```
->> True if the weigh is upper than the specified value.
-
-> ### Weigh Lower
->>```
->>weigh<3;
->>```
->> True if the weigh is lower than the specified value.
-
-> ### Speed Upper
->>```
->>speed>3;
->>```
->> True if the speed is upper than the specified value.
-
-> ### Speed Lower
->>```
->>speed<3;
->>```
->> True if the speed is lower than the specified value.
-
-> ### Inventory Is Full
->>```
->>invfl;
->>```
->> True if the inventory is full.
 
 
 
