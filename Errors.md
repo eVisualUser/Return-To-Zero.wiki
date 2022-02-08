@@ -8,6 +8,9 @@ In this page is describe all error you can meet.
 >You probably need to restart your computer.
 >Can append when you start multiple instance of the game, but not the same build.
 
+### 3221225477
+>Appear when you missed a ';' at the end of an condition or action.
+
 ## Text Message
 
 ### Cannot Parse
