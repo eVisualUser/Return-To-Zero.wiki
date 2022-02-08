@@ -1,8 +1,6 @@
 # Pages
 This page contain all information about the actions, conditions and writing page.
 
-<!>Not Supported At Now<!>
-
 ## Actions
 
 >> ### Goto
@@ -160,17 +158,6 @@ This page contain all information about the actions, conditions and writing page
 
 ## Conditions
 
-> ### Luck Upper
->>```
->>luck>3;
->>```
->> True if luck is upper than the specified value.
-
-> ### Luck Lower
->>```
->>luck<3;
->>```
->> True if luck is lower than the specified value.
 
 
 
