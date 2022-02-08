@@ -72,18 +72,6 @@ This page contain all information about the actions, conditions and writing page
 >>```
 >> Mag 1 of speed.
 
-> ### +inv
->>```
->>+inv;
->>```
->> Add 1 slot in the inventory.
-
-> ### -inv
->>```
->>-inv
->>```
->> Mag 1 slot in the inventory.
-
 > ### Set as Doctor
 >>```
 >>doc;
