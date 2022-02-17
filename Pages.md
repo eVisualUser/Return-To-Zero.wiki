@@ -18,7 +18,7 @@ This page contain all information about the actions, conditions and writing page
 
 > ### Save Neighbor Son
 >> ```
->> save_ngh_son;
+>> save_son;
 >> ```
 >> Save than you save the neighbor son.
 
@@ -26,49 +26,61 @@ This page contain all information about the actions, conditions and writing page
 >> ```
 >> +food;
 >> ```
->> Add 1 of food.
+>> +1 of food.
 
 > ### -food
 >> ```
 >> -food;
 >> ```
->> Mag 1 of food.
+>> -1 of food.
 
 > ### +social
 >> ```
 >> +social;
 >> ```
->> Add 1 in sociability.
+>> +1 in sociability.
 
 > ### -social
 >> ```
 >> -social;
 >> ```
->> Mag 1 in sociability.
+>> -1 in sociability.
 
 > ### +weight
 >>```
 >>+weight;
 >>```
->>Add 1 of weight.
+>> +1 of weight.
 
 > ### -Weight
 >> ```
 >> -weight
 >> ```
->> Mag 1 of weight.
+>> -1 of weight.
 
 > ### +speed
 >>```
 >>+speed;
 >>```
->> Add 1 of speed
+>> +1 of speed
 
 > ### -speed
 >>```
 >>-speed;
 >>```
->> Mag 1 of speed.
+>> -1 of speed.
+
+> ### +energy
+>>```
+>>+energy;
+>>```
+>> +1 of energy
+
+> ### -energy
+>>```
+>>-energy;
+>>```
+>> -1 of energy.
 
 > ### Set as Doctor
 >>```
@@ -104,61 +116,80 @@ This page contain all information about the actions, conditions and writing page
 >>```
 >>+syringe;
 >>```
->> Add one syringe
+>> +1 syringe
 
 > ### -syringe
 >>```
 >>-syringe;
 >>```
->> Mag one syringe
+>> -1 syringe
 
 > ### +gapple hook
 >>```
 >>+grapple_hook;
 >>```
->> Add 1 Grapple Hook
+>> +1 Grapple Hook
 
 > ### -gapple hook
 >>```
 >>-grapple_hook;
 >>```
->> Mag 1 Grapple Hook
+>> -1 Grapple Hook
 
 > ### +pickaxe
 >>```
 >>+pickaxe;
 >>```
->> Add 1 Piackaxe.
+>> +1 Pickaxe.
 
 > ### +cabon boots
 >>```
 >>+carbon_boots;
 >>```
->> Add 1 Carbon Booots
+>> +1 Carbon Booots
 
 > ### -cabon boots
 >>```
 >>-carbon_boots;
 >>```
->> Mag 1 Carbon Booots
+>> -1 Carbon Booots
 
 > ### +flare
 >>```
 >>+flare
 >>```
->> Add 1 flare.
+>> +1 flare.
 
 > ### -flare
 >>```
 >>-flare
 >>```
->> Mag 1 flare.
+>> -1 flare.
+
+> ### Binocular
+>>```
+>>+binocular
+>>```
+>> +1 Binocular
+
+> ### Binocular
+>>```
+>>-binocular
+>>```
+>> -1 Binocular
 
 ***
 
 ## Conditions
 
+All object and player statistic have this template:
+- The '!' before to cancel the printing if have 0 of it.
+- Without the '!' before to print if you have more than 0.
 
+The '!' work with specialties.
 
-
+You have some special conditions, working with the template.
+luck_low => true if value >= 2
+luck_med => true if value >= 3
+luck_high => true if value >= 5
 
