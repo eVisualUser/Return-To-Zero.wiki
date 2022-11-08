@@ -1,10 +1,16 @@
 # Return To Zero Wiki
 
 ## Summary
-1. How to install/compile the sources
-2. How to add an action or condition
-3. How to create a page
-4. How to create your custom game
+0. Tips
+1. How to install/compile the sources **Easy**
+2. How to add an action or condition **Medium**
+3. How to create a page **Easy**
+4. How to create your custom game **Medium**
+
+## 0.Tips
+Download the game to see how it look.
+Use a good logic to choose the index id's.
+Respect a strict rules to name your files.
 
 ## 1.How to install/compile the sources
 Let's learn how to get the sources and compile.
