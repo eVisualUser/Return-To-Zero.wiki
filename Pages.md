@@ -1,5 +1,5 @@
 # Pages
-This page contain all information about the actions, conditions and writing page.
+This page contain all default actions and conditions.
 
 ## Actions
 
